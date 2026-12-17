@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Number (Jordan)"
 identifier: al-urdun-al-raqm-al-watani
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Number — الرقم الوطني (al-Raqm al-Waṭanī) |
 | Country | Jordan (الأردن (al-Urdun)), ISO 3166 code `JO` |
 | Slug | `al-urdun-al-raqm-al-watani` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`al-urdun-al-raqm-al-watani`](https://github.com/publicprojects-io/al-urdun-al-raqm-al-watani/tree/main/implementations/rust) (Rust) |
 

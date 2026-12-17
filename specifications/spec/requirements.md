@@ -1,7 +1,7 @@
 ---
 title: "Requirements: National Number (Jordan)"
 identifier: al-urdun-al-raqm-al-watani
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

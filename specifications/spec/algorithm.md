@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Number (Jordan)"
 identifier: al-urdun-al-raqm-al-watani
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -123,5 +123,5 @@ function check_digits(s, lengths):
 
 ## Source
 
-The reference implementation is section `al-urdun-al-raqm-al-watani` of `generator/defs/al-urdun-al-raqm-al-watani/defs/rust.rs` in the Rust
+The reference implementation is section `al-urdun-al-raqm-al-watani` of `al-urdun-al-raqm-al-watani/defs/rust.rs` in the Rust
 generator, emitted as the crate [`al-urdun-al-raqm-al-watani`](https://github.com/publicprojects-io/al-urdun-al-raqm-al-watani/tree/main/implementations/rust).
